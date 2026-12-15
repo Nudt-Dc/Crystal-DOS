@@ -1,5 +1,7 @@
 # Crystal + DOS: core implementation
 
+For the MP cluster holdouts in Supporting Information Section S11, see [Reproduce Tables S15 and S16](jctc_20261215/mp_holdout/README.md).
+
 For the JCTC revision, start with the [offline analysis instructions](jctc_20261215/README.md) and [experiment settings](jctc_20261215/protocol.json). These scripts use the matching [research data](https://github.com/Nudt-Dc/Crystal-DOS-ResearchData) and run without a GPU.
 
 Core implementation of training-time electronic-structure knowledge transfer for crystal-only prediction of bulk and shear moduli, K and G (GPa).
