@@ -1,0 +1,18 @@
+--- historical-MP/entrypoint.py
++++ published/entrypoint.py
+@@ -758,6 +758,7 @@
+         "atom-init-json",
+     ):
+         parser.add_argument(f"--{name}", required=True)
++    parser.add_argument("--soap-dir")
+     parser.add_argument("--evaluation-unit", required=True)
+     parser.add_argument("--device", default="cuda:0")
+ 
+@@ -787,6 +788,7 @@
+         args.split_dir,
+         args.controls_dir,
+         evaluation_unit=args.evaluation_unit,
++        soap_dir=args.soap_dir,
+     )
+     cache = CrystalGraphCache(args.graph_cache_dir, expected_material_ids=data.material_ids)
+     if args.command == "train":

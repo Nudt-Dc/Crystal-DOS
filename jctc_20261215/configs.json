@@ -1,0 +1,1082 @@
+{
+  "AFLOW_label_fraction_001_20260910_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_001_20260910_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_001_20260910_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_001_20260911_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_001_20260911_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_001_20260911_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_001_20260912_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_001_20260912_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_001_20260912_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_005_20260910_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_005_20260910_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_005_20260910_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_005_20260911_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_005_20260911_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_005_20260911_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_005_20260912_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_005_20260912_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_005_20260912_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_010_20260910_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_010_20260910_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_010_20260910_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_010_20260911_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_010_20260911_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_010_20260911_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_010_20260912_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_010_20260912_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "AFLOW_label_fraction_010_20260912_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_001_20260910_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_001_20260910_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_001_20260910_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_001_20260911_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_001_20260911_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_001_20260911_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_001_20260912_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_001_20260912_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_001_20260912_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.01,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_005_20260910_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_005_20260910_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_005_20260910_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_005_20260911_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_005_20260911_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_005_20260911_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_005_20260912_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_005_20260912_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_005_20260912_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.05,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_010_20260910_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_010_20260910_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_010_20260910_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260910,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_010_20260911_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_010_20260911_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_010_20260911_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260911,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_010_20260912_lowlabel_full_correct": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_010_20260912_lowlabel_full_shuffled": {
+    "alignment_weight": 0.02,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.1,
+    "dos_assignment_policy": "within_train_observed_sattolo",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "deterministic_dropout",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 0.5,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  },
+  "MP_label_fraction_010_20260912_lowlabel_structure": {
+    "alignment_weight": 0.0,
+    "base_seed": 20260912,
+    "batch_size": 256,
+    "distillation_weight": 0.0,
+    "dos_assignment_policy": "identity",
+    "dos_normalization": "all_observed_training_rows_only",
+    "epochs": 30,
+    "input_policy": "always_missing",
+    "label_fraction": 0.1,
+    "learning_rate": 0.001,
+    "modality_dropout": 1.0,
+    "optimizer": "Adam",
+    "property_loss": "label_masked_equal_target_smooth_l1",
+    "selection": "crystal_only_validation_mean_standardized_k_g_mae",
+    "student_inference_modalities": [
+      "crystal"
+    ],
+    "target_normalization": "labelled_training_rows_only"
+  }
+}

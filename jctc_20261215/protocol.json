@@ -1,0 +1,30 @@
+{
+  "version": "jctc_20261215",
+  "training_environment": {"python": "3.11.16", "pytorch": "2.12.1", "cuda": "12.6", "os": "Linux", "gpus_per_job": 1},
+  "matched_experiment": {
+    "seeds": [20260910, 20260911, 20260912],
+    "label_repeat": 0, "fractions": [0.01, 0.05, 0.10], "alignment_temperature": 0.1,
+    "selection": "First minimum of the mean of K and G standardized validation MAEs",
+    "prediction_inputs": ["crystal"],
+    "historical_entrypoint_sha256": {
+      "MP": "0274a027629b2badd33fa7393c78abe73a08f03211fbce5ddf47b2bf336f9a39",
+      "AFLOW": "6fb07b8042d0abe0be4bef4c93d7bb1161a746816e2e67d6e20f79a54edec476"
+    }
+  },
+  "spectra": {"energy_reference": "Fermi", "grid_eV": [-10, 8], "points": 576, "interpolation": "linear", "integral": 1, "channels": [16,32], "kernel": 9, "second_stride": 2},
+  "crystal": {"radius_angstrom": 8, "max_neighbors": 12, "atom_features": 92, "embedding": 64, "graph_layers": 3, "edge_features": 41, "gaussian_step_angstrom": 0.2, "gaussian_width_angstrom": 0.2, "predictor": [128,128,64]},
+  "partitions": {
+    "SOAP": {"periodic": true, "r_cut": 5, "n_max": 6, "l_max": 4, "sigma": 0.5, "rbf": "gto", "average": "inner", "compression": "mu1nu1"},
+    "reduction": "L2 normalization, randomized truncated SVD to 256 dimensions, L2 normalization",
+    "svd_and_clustering_seed": 20260908, "initial_clusters": 10, "init": "k-means++", "n_init": 20, "max_iter": 500, "algorithm": "lloyd",
+    "MP": "loco_01 through loco_09. Exclude pilot partition loco_00 from evaluation.",
+    "AFLOW": "loco_00 through loco_08 after merging the 62-member cluster into its nearest cluster."
+  },
+  "baseline_settings_from_SI": {
+    "ALIGNN": {"alignn_layers": 4, "gcn_layers": 4, "hidden": 256, "atom_features": 92, "optimizer": "Adam", "lr": 0.001, "scheduler": "none", "loss": "standardized smooth L1", "microbatch_max": 16, "logical_batch": 256, "windows_one_trajectory": [30,90]},
+    "PotNet": {"conv_layers": 3, "hidden": 256, "outputs": 2, "optimizer": "AdamW", "lr": 0.001, "scheduler": "OneCycle", "loss": "standardized MSE", "batch": 64, "windows_one_trajectory": [30,90], "separate_trajectory_epochs": 500}
+  },
+  "MP_probe": {"primary": ["D1","D2","D4"], "ridge_alpha": [0.0001,0.001,0.01,0.1,1,10,100,1000], "training_scale_ddof": 1, "agreement_permutation": "20261214 plus integer fold suffix"},
+  "composition": {"unit": "unique validation material", "seed": 20261215, "draws": 2000, "percentiles": [2.5,97.5]},
+  "MC3D": {"branch": "elastic.FD.PseudoDojo.VRH_average", "unit": "GPa", "historical_bootstrap_seed": 20260929, "draws": 2000, "intervals": "archived endpoints"}
+}

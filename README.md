@@ -1,5 +1,7 @@
 # Crystal + DOS: core implementation
 
+For the JCTC revision, start with the [offline analysis instructions](jctc_20261215/README.md) and [experiment settings](jctc_20261215/protocol.json). These scripts use the matching [research data](https://github.com/Nudt-Dc/Crystal-DOS-ResearchData) and run without a GPU.
+
 Core implementation of training-time electronic-structure knowledge transfer for crystal-only prediction of bulk and shear moduli, K and G (GPa).
 
 The paper's matched low-label experiment uses `crystal_dos_low_label_loco_v1.py` and `PrivilegedCrystalDosModelV3`. All three conditions share the same model, structure batches, label masks and crystal-only validation procedure. The conditions are `lowlabel_structure`, `lowlabel_full_correct`, and `lowlabel_full_shuffled`. DOS is used only during training; inference accepts crystal graphs and the checkpoint's target normalizers.
